@@ -1,0 +1,6 @@
+{
+  "name": "SA Trading Academy",
+  "description": "Learn Trading & Earn With Confidence. Start your trading journey with SA Trading and learn everything from Basic to Advanced levels in a simple and beginner-friendly way.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
